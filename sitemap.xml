@@ -1,59 +1,59 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://raproulx.github.io/nddeltat/about.html</loc>
-    <lastmod>2026-11-28T08:23:46.065Z</lastmod>
-  </url>
-  <url>
-    <loc>https://raproulx.github.io/nddeltat/galleries/oct/index.html</loc>
-    <lastmod>2026-11-28T08:27:30.114Z</lastmod>
-  </url>
-  <url>
-    <loc>https://raproulx.github.io/nddeltat/galleries/sep/index.html</loc>
-    <lastmod>2026-11-28T08:27:30.141Z</lastmod>
+    <loc>https://raproulx.github.io/nddeltat/historical.html</loc>
+    <lastmod>2026-11-30T08:22:41.864Z</lastmod>
   </url>
   <url>
     <loc>https://raproulx.github.io/nddeltat/galleries/aug/index.html</loc>
-    <lastmod>2026-11-28T08:27:29.963Z</lastmod>
-  </url>
-  <url>
-    <loc>https://raproulx.github.io/nddeltat/galleries/mar/index.html</loc>
-    <lastmod>2026-11-28T08:27:30.036Z</lastmod>
-  </url>
-  <url>
-    <loc>https://raproulx.github.io/nddeltat/forecast.html</loc>
-    <lastmod>2026-11-28T08:23:46.253Z</lastmod>
-  </url>
-  <url>
-    <loc>https://raproulx.github.io/nddeltat/index.html</loc>
-    <lastmod>2026-11-28T08:23:46.902Z</lastmod>
-  </url>
-  <url>
-    <loc>https://raproulx.github.io/nddeltat/historical.html</loc>
-    <lastmod>2026-11-28T08:23:46.902Z</lastmod>
-  </url>
-  <url>
-    <loc>https://raproulx.github.io/nddeltat/galleries.html</loc>
-    <lastmod>2026-11-28T08:23:46.253Z</lastmod>
-  </url>
-  <url>
-    <loc>https://raproulx.github.io/nddeltat/galleries/apr/index.html</loc>
-    <lastmod>2026-11-28T08:27:29.926Z</lastmod>
-  </url>
-  <url>
-    <loc>https://raproulx.github.io/nddeltat/galleries/jul/index.html</loc>
-    <lastmod>2026-11-28T08:27:29.987Z</lastmod>
+    <lastmod>2026-11-30T08:25:18.055Z</lastmod>
   </url>
   <url>
     <loc>https://raproulx.github.io/nddeltat/galleries/nov/index.html</loc>
-    <lastmod>2026-11-28T08:27:30.089Z</lastmod>
+    <lastmod>2026-11-30T08:25:18.151Z</lastmod>
   </url>
   <url>
-    <loc>https://raproulx.github.io/nddeltat/galleries/may/index.html</loc>
-    <lastmod>2026-11-28T08:27:30.065Z</lastmod>
+    <loc>https://raproulx.github.io/nddeltat/galleries/mar/index.html</loc>
+    <lastmod>2026-11-30T08:25:18.111Z</lastmod>
+  </url>
+  <url>
+    <loc>https://raproulx.github.io/nddeltat/galleries/sep/index.html</loc>
+    <lastmod>2026-11-30T08:25:18.191Z</lastmod>
+  </url>
+  <url>
+    <loc>https://raproulx.github.io/nddeltat/about.html</loc>
+    <lastmod>2026-11-30T08:22:40.965Z</lastmod>
+  </url>
+  <url>
+    <loc>https://raproulx.github.io/nddeltat/forecast.html</loc>
+    <lastmod>2026-11-30T08:22:41.153Z</lastmod>
+  </url>
+  <url>
+    <loc>https://raproulx.github.io/nddeltat/galleries.html</loc>
+    <lastmod>2026-11-30T08:22:41.153Z</lastmod>
+  </url>
+  <url>
+    <loc>https://raproulx.github.io/nddeltat/index.html</loc>
+    <lastmod>2026-11-30T08:22:41.864Z</lastmod>
   </url>
   <url>
     <loc>https://raproulx.github.io/nddeltat/galleries/jun/index.html</loc>
-    <lastmod>2026-11-28T08:27:30.015Z</lastmod>
+    <lastmod>2026-11-30T08:25:18.095Z</lastmod>
+  </url>
+  <url>
+    <loc>https://raproulx.github.io/nddeltat/galleries/jul/index.html</loc>
+    <lastmod>2026-11-30T08:25:18.074Z</lastmod>
+  </url>
+  <url>
+    <loc>https://raproulx.github.io/nddeltat/galleries/may/index.html</loc>
+    <lastmod>2026-11-30T08:25:18.132Z</lastmod>
+  </url>
+  <url>
+    <loc>https://raproulx.github.io/nddeltat/galleries/apr/index.html</loc>
+    <lastmod>2026-11-30T08:25:18.025Z</lastmod>
+  </url>
+  <url>
+    <loc>https://raproulx.github.io/nddeltat/galleries/oct/index.html</loc>
+    <lastmod>2026-11-30T08:25:18.169Z</lastmod>
   </url>
 </urlset>
